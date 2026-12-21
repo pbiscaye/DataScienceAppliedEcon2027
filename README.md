@@ -4,9 +4,13 @@ This repository contains materials for the 2027 edition of my **Data Science for
 
 The course introduces data science tools and approaches useful for applied economic research, with many examples and applications drawn from development economics. All practical applications in the course use **Python**.
 
-See the [Syllabus](Syllabus_Biscaye_DataScience.pdf) for an overview of the course organization and the course outline below for links to the materials. For questions or comments about the materials, contact me at [pierre.biscaye@uca.fr](mailto:pierre.biscaye@uca.fr).
+See the [Syllabus](Syllabus_Biscaye_DataScience.pdf) for an overview of the course organization and the course outline below for a list of topics. For questions or comments about the materials, contact me at [pierre.biscaye@uca.fr](mailto:pierre.biscaye@uca.fr).
 
-Instructions to set up the Python environment for the course are in the [course setup guide](Data_Science_Class_Setup_Guide.pdf). More experienced Python users can directly set up the environment using the provided environment.yml or pixi.toml and pixi.lock files. 
+## Getting started
+
+Instructions to set up the Python environment for the course are in the [course setup guide](Data_Science_Class_Setup_Guide.pdf), which is also available in [French](Data_Science_Class_Setup_Guide_FR.pdf). The setup guide assumes no experience with using the terminal/command interface or with Python, and uses Pixi as the package and environment manager. More experienced Python users can directly set up the environment using the provided environment.yml or pixi.toml and pixi.lock files. 
+
+Python and Jupyter Notebook introductory materials are included in the [Python Preparation](Python Preparation) folder, with materials in both English and French. I include a series of notebooks walking through the basics for beginners to create the foundations for the rest of the course. The goal of the course is not Python mastery or memorizing Python code, but a solid understanding of Python is necessary to fully benefit from the course materials.
 
 ## Course outline
 
